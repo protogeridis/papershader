@@ -1,0 +1,12 @@
+{
+  "id": "65c261",
+  "name": "Paper Shaders",
+  "modes": ["canvas"],
+  "icon": "./icon.svg",
+  "components": [
+    {
+      "name": "Mesh Gradient",
+      "path": "./src/shaders/MeshGradientShader.tsx"
+    }
+  ]
+}
